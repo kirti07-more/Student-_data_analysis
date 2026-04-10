@@ -1,0 +1,5 @@
+print("i am kirti , i am studying in fy ds at ssvps science college dhule")
+print(input("what is your favrouit subject?"))
+print(input("ok"))
+print(int(input("how many subject of you?")))
+print(input("okay!"))
